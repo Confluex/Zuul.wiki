@@ -139,7 +139,7 @@ If you have encrypted properties, you'll need to configure the password. This is
 One convenient way of configuring this is to simply start your server with the configuration option.
 
 <pre>
--DZUUL_PASSWORD=baddpassword1
+-DZUUL_PASSWORD=badpassword1
 </pre>
 
 This isn't the most secure but it works. Alternately, you could set the system environment variable pragmatically before the spring bootstrap runs. Ultimately, this is more secure but still not perfect. I'm still working on ideas for making this password exchange more secure. 
