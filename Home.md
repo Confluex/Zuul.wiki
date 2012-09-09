@@ -6,13 +6,6 @@ I'm working hard on polishing up the application for 1.0 release. Check back her
 
 You can visit the [Project Homepage](http://devnull.org/) for more details until then.
 
-# Table of Contents
-
-* [Installation](https://github.com/mcantrell/zuul/wiki/Installation)
-* [Client Integration] (https://github.com/mcantrell/Zuul/wiki/Client-Integration)
-* [Release Candidate TODO List](https://github.com/mcantrell/zuul/wiki/TODO)
-* [Roadmap](https://github.com/mcantrell/zuul/wiki/Roadmap)
-
 
 
 
