@@ -59,6 +59,9 @@ http://www.springframework.org/schema/context http://www.springframework.org/sch
     </zuul:properties>
 </beans>
 ```
+
+There are a variety of strategies for configuring the environment property (Spring expression language, properties files, environment variables, etc.). Get creative. I'll post some examples if I get some time. 
+
 <hr/>
 
 **zuul:properties attributes**
