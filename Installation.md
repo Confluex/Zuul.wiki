@@ -1,5 +1,9 @@
 Zuul requires a java servlet container. For this document, I'll assume you're using [Tomcat](http://tomcat.apache.org).
 
+# Downloads
+
+[1.0-SNAPSHOT](https://s3.amazonaws.com/zuul/zuul-web-1.0-SNAPSHOT.war) **warning:** _still under active development_
+
 # Environment
 
 * Create an environment variable named ZUUL_HOME
