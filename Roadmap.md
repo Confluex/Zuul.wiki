@@ -5,3 +5,4 @@ Things I'm considering adding after the 1.0 release:
 * LDAP authentication alternative to SSO
 * Alternative database storages (currently uses local h2)
 * Webdav access  
+* Asymmetrical Encryption 
