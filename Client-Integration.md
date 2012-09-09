@@ -136,6 +136,7 @@ The zuul:file-store element is optional. It caches copies of the files (with enc
 
 If you prefer to use Jasypt directly, you can configure it as such:
 
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -149,6 +150,7 @@ http://www.jasypt.org/schema/encryption http://www.jasypt.org/schema/encryption/
             encryptor="encryptor"/>
 
 </beans>
+```
 
 If you aren't using spring, you can configure the properties file directly from their API:
 
