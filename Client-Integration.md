@@ -1,4 +1,3 @@
-
 Zuul provides RESTful web services to render configurations for your applications. Configurations can be accessed via URL conventions.
 
 <pre>
@@ -132,6 +131,19 @@ The zuul:file-store element is optional. It caches copies of the files (with enc
 		<tr>
 	</tbody>
 </table>
+
+**Decryption**
+
+If you have encrypted properties, you'll need to configure the password for the key used to encrypt the config in zuul. This is currently read from the system environment variable: ZUUL_PASSWORD. 
+
+One convenient way of configuring this is to simply start your server with the configuration option.
+
+<pre>
+-DZUUL_PASSWORD=baddpassword1
+</pre>
+
+This isn't the most secure but it works. Alternately, you could set the system environment variable pragmatically before the spring bootstrap runs. Ultimately, this is more secure but still not perfect. I'm still working on ideas for making this password exchange more secure. 
+
 
 # Jaspyt
 
