@@ -3,6 +3,7 @@ Zuul is a web application for centralized configuration management for your inte
 # Table of Contents
 
 * [Installation](https://github.com/mcantrell/zuul/wiki/Installation)
+* [Release Candidate TODO List](https://github.com/mcantrell/zuul/wiki/TODO)
 
 # Under Construction
 
