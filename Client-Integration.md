@@ -134,7 +134,7 @@ The zuul:file-store element is optional. It caches copies of the files (with enc
 
 **Decryption**
 
-If you have encrypted properties, you'll need to configure the password for the key used to encrypt the config in zuul. This is currently read from the system environment variable: ZUUL_PASSWORD. 
+If you have encrypted properties, you'll need to configure the password. This is currently read from the system environment variable: ZUUL_PASSWORD. 
 
 One convenient way of configuring this is to simply start your server with the configuration option.
 
