@@ -22,6 +22,4 @@ You can visit the [Project Homepage](http://devnull.org/) for more details until
 * Change Auditing
 * LDAP authentication alternative to SSO
 * Alternative database storages (currently uses local h2)
-
-
-* 
+* Webdav access  
