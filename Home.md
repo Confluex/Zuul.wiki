@@ -20,6 +20,7 @@ You can visit the [Project Homepage](http://devnull.org/) for more details until
 # Roadmap
 
 * Change Auditing
+* Grails Plugin
 * LDAP authentication alternative to SSO
 * Alternative database storages (currently uses local h2)
 * Webdav access  
