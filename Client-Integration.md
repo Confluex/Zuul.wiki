@@ -109,11 +109,9 @@ http://www.springframework.org/schema/context http://www.springframework.org/sch
 	</tbody>
 </table>
 
-**zuul:file-store**
+**zuul:file-store attributes**
 
 The zuul:file-store element is optional. It caches copies of the files (with encrypted values) to the local filesystem. If configured, it will be used as a backup strategy if the zuul web services are unavailable.
-
-**zuul:file-store attributes**
 
 <table>
 	<thead>
