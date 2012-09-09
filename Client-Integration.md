@@ -58,6 +58,7 @@ http://www.springframework.org/schema/context http://www.springframework.org/sch
     </zuul:properties>
 </beans>
 ```
+<hr/>
 
 **zuul:properties attributes**
 <table>
@@ -108,6 +109,7 @@ http://www.springframework.org/schema/context http://www.springframework.org/sch
 		<tr>
 	</tbody>
 </table>
+<hr/>
 
 **zuul:file-store attributes**
 
@@ -133,6 +135,7 @@ _If left un-configured, the application will throw an exception upon startup if 
 		<tr>
 	</tbody>
 </table>
+<hr/>
 
 **Decryption**
 
