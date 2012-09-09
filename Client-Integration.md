@@ -59,7 +59,7 @@ http://www.springframework.org/schema/context http://www.springframework.org/sch
 </beans>
 ```
 
-**Configuration Attributes**
+**zuul:properties attributes**
 <table>
 	<thead>
 		<tr>
@@ -104,6 +104,31 @@ http://www.springframework.org/schema/context http://www.springframework.org/sch
 			<td>http-client-ref</td>
 			<td>Reference to a custom httpcomponents http-client</td>
 			<td>A default client is created by default. You can override if needed</td>
+			<td>false</td>
+		<tr>
+	</tbody>
+</table>
+
+**zuul:file-store**
+
+The zuul:file-store element is optional. It caches copies of the files (with encrypted values) to the local filesystem. If configured, it will be used as a backup strategy if the zuul web services are unavailable.
+
+**zuul:file-store attributes**
+
+<table>
+	<thead>
+		<tr>
+			<th>Attribute</th>
+			<th>Description</th>
+			<th>Default</th>
+			<th>Required</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>path</td>
+			<td>File Resource to contain the cached files.</td>
+			<td>Uses the java.io.tmp system property by default</td>
 			<td>false</td>
 		<tr>
 	</tbody>
