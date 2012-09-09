@@ -2,8 +2,20 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 
 # Downloads
 
-[1.0-SNAPSHOT](https://s3.amazonaws.com/zuul/zuul-web-1.0-SNAPSHOT.war) **warning:** _still under active development_
-
+<table>
+	<thead>
+		<tr>
+			<th>Version</th>
+			<th>Notes</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td><a href="https://s3.amazonaws.com/zuul/zuul-web-1.0-SNAPSHOT.war">1.0-SNAPSHOT</a></td>
+			<td><strong>warning:</strong> <em>still under active development</em></td>
+		<tr>
+	</tbody>
+</table>
 # Environment
 
 * Create an environment variable named ZUUL_HOME
