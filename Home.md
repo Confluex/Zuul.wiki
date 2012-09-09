@@ -1,6 +1,8 @@
 Zuul is a web application for centralized configuration management for your internal applications.
 
-* [Installation](Installation)
+# Table of Contents
+
+* [Installation](https://github.com/mcantrell/zuul/wiki/Installation)
 
 # Under Construction
 
