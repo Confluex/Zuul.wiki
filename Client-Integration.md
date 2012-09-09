@@ -27,6 +27,7 @@ http://mydomain/zuul/settings/dev/hr-services-config.json
 http://mydomain/zuul/settings/qa/hr-services-config.json
 http://mydomain/zuul/settings/qa/hr-services-config.json
 </pre>
+<hr/>
 
 # Spring Client
 
@@ -148,7 +149,7 @@ One convenient way of configuring this is to simply start your server with the c
 </pre>
 
 This isn't the most secure but it works. Alternately, you could set the system environment variable pragmatically before the spring bootstrap runs. Ultimately, this is more secure but still not perfect. I'm still working on ideas for making this password exchange more secure. 
-
+<hr/>
 
 # Jaspyt
 
@@ -171,6 +172,7 @@ http://www.jasypt.org/schema/encryption http://www.jasypt.org/schema/encryption/
 ```
 
 If you aren't using spring, you can configure the properties file directly from their API. Take a look at their docs until I can get time to provide an example.
+<hr/>
 
 # Non-Java Clients
 
