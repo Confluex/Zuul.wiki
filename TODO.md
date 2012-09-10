@@ -1,6 +1,6 @@
 Release Candidate TODO List:
 
-* Work on documentation (duh)
+* Work on documentation
 * Finish SSO integration with other Login Providers (currently only works with Google and Yahoo)
 * CRUD pages to customize environments (dev/qa/prod are hard coded right now)
 * Implement Liquibase from initial database installation/population
