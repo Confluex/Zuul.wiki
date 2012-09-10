@@ -11,21 +11,21 @@ http://mydomain/zuul/settings/{environment}/{config-name}.{extension}
 <pre>
 http://mydomain/zuul/settings/dev/hr-services-config
 http://mydomain/zuul/settings/qa/hr-services-config
-http://mydomain/zuul/settings/qa/hr-services-config
+http://mydomain/zuul/settings/prod/hr-services-config
 </pre>
 
 **Java Properties**
 <pre>
 http://mydomain/zuul/settings/dev/hr-services-config.properties
 http://mydomain/zuul/settings/qa/hr-services-config.properties
-http://mydomain/zuul/settings/qa/hr-services-config.properties
+http://mydomain/zuul/settings/prod/hr-services-config.properties
 </pre>
 
 **JSON**
 <pre>
 http://mydomain/zuul/settings/dev/hr-services-config.json
 http://mydomain/zuul/settings/qa/hr-services-config.json
-http://mydomain/zuul/settings/qa/hr-services-config.json
+http://mydomain/zuul/settings/prod/hr-services-config.json
 </pre>
 <hr/>
 
