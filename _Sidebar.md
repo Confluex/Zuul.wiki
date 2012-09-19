@@ -1,5 +1,5 @@
 * [Home](https://github.com/mcantrell/zuul/wiki/Home)
 * [Installation](https://github.com/mcantrell/zuul/wiki/Installation)
 * [Client Integration] (https://github.com/mcantrell/Zuul/wiki/Client-Integration)
-* [Release Candidate TODO List](https://github.com/mcantrell/zuul/wiki/TODO)
+* [RC1 Milestone Issues](https://github.com/mcantrell/Zuul/issues?milestone=1&page=1&state=open)
 * [Roadmap](https://github.com/mcantrell/zuul/wiki/Roadmap)
