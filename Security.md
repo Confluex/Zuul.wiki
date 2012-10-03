@@ -109,6 +109,22 @@ For instance, if you'd rather use Active Directory with Basic Authentication you
     </s:http>
 </beans>
 ```
-Due to the nature of how LDAP or Active Directory can be configured, you're mileage may vary. You'll probably want to adjust the search paths and login credentials to match your environment and needs but this will get you started. Please check the spring security documentation if you have questions or if you need assistance, open and issue and I'll do my best to assist. 
+Due to the nature of how LDAP or Active Directory can be configured, you're mileage may vary. You'll probably want to adjust the search paths and login credentials to match your environment and needs but this will get you started. Please check the [Spring-Security documentation] (http://static.springsource.org/spring-security/site/docs/3.1.x/reference/ldap.html) to learn more. 
 
-At some point in the future, I plan on building in a more sophisticated method for configuring alternate authentication mechanisms.
+If you need assistance, open and issue and I'll do my best to assist. At some point in the future, I plan on building in a more sophisticated method for configuring alternate authentication mechanisms.
+
+
+# Access Control
+
+Zuul takes a very liberal approach to accessing the configuration services. By default, everyone is allowed to read the services. Sensitive values should be encrypted. If you decide that you'd rather tweak the settings, take a look at the URL mappings in WEB-INF/classes/security-context.xml
+
+```xml
+        <intercept-url pattern="/account/**" access="hasRole('ROLE_GUEST')"/>
+        <intercept-url pattern="/settings/create**" access="hasRole('ROLE_ADMIN')"/>
+        <intercept-url pattern="/settings/**/*.properties" access="permitAll"/>
+        <intercept-url pattern="/settings/**" access="hasRole('ROLE_USER')"/>
+        <intercept-url pattern="/system/**" access="hasRole('ROLE_SYSTEM_ADMIN')"/>
+        <intercept-url pattern="/admin/**" access="hasRole('ROLE_ADMIN')"/>
+        <intercept-url pattern="/**" access="permitAll"/>
+```
+Obviously, you can tweak these to your liking. Please view the [Spring-Security documentation](http://static.springsource.org/spring-security/site/docs/3.1.x/reference/ns-config.html#ns-minimal) for more details.
