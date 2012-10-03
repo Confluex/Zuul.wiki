@@ -36,6 +36,11 @@ The following roles are used to secure functions of the application.
 	</tbody>
 </table>
 
+
+# First User
+
+In order to ease the installation process, the first user to login to the system will automatically be granted ROLE_SYSTEM_ADMIN. Subsequent users will go through the normal workflow/role assignments.
+
 # Custom Security
 
 Spring-Security is a pluggable security framework which is used by Zuul. If you find that you have security requirements than the default, you can edit the configuration files to your liking. 
