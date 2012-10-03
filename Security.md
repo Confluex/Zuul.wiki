@@ -43,7 +43,7 @@ In order to ease the installation process, the first user to login to the system
 
 # Custom Security
 
-Spring-Security is a pluggable security framework which is used by Zuul. If you find that you have security requirements than the default, you can edit the configuration files to your liking. 
+Spring-Security is a pluggable security framework which is used by Zuul. If you find that you have different security requirements than the default, you can edit the configuration files to your liking. 
 
 For instance, if you'd rather use Active Directory with Basic Authentication you can edit the WEB-INF/classes/security-context.xml file with the following configuration:
 
@@ -114,7 +114,7 @@ For instance, if you'd rather use Active Directory with Basic Authentication you
     </s:http>
 </beans>
 ```
-Due to the nature of how LDAP or Active Directory can be configured, you're mileage may vary. You'll probably want to adjust the search paths and login credentials to match your environment and needs but this will get you started. Please check the [Spring-Security documentation] (http://static.springsource.org/spring-security/site/docs/3.1.x/reference/ldap.html) to learn more. 
+Due to the nature of how LDAP or Active Directory can be configured, your mileage may vary. You'll probably want to adjust the search paths and login credentials to match your environment and needs but this will get you started. Please check the [Spring-Security documentation] (http://static.springsource.org/spring-security/site/docs/3.1.x/reference/ldap.html) to learn more. 
 
 If you need assistance, open and issue and I'll do my best to assist. At some point in the future, I plan on building in a more sophisticated method for configuring alternate authentication mechanisms.
 
