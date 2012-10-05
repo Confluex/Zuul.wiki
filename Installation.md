@@ -20,7 +20,7 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 
 * Create an environment variable named ZUUL_HOME
 * Unzip install file into this directory.
-* Copy the zuul.war file into your servlet container's appropriate directory (TOMCAT_HOME/webapps for Tomcat).
+* Copy the deploy/zuul.war file into your servlet container's appropriate directory (TOMCAT_HOME/webapps for Tomcat).
 
 Have a look around the ZUUL_HOME/conf/zuul-data-config.properties file. You'll probably want to make some adjustments. By default, it's setup to run an embedded database and SMTP server for evaluation purposes. 
 
