@@ -79,7 +79,7 @@ For instance, if you'd rather use Active Directory with Basic Authentication you
                 </entry>
                 <entry key="CN=Read Only,CN=Users,DC=acme,DC=com">
                     <list>
-                        <value>ROLE_ADMIN</value>
+                        <value>ROLE_USER</value>
                     </list>
                 </entry>
             </map>
