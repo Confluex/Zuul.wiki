@@ -41,6 +41,22 @@ The following roles are used to secure functions of the application.
 
 In order to ease the installation process, the first user to login to the system will automatically be granted ROLE_SYSTEM_ADMIN. Subsequent users will go through the normal workflow/role assignments.
 
+# Access Control
+
+Zuul takes a very liberal approach to accessing the configuration services. By default, everyone is allowed to read the services. Sensitive values should be encrypted. If you decide that you'd rather tweak the settings, take a look at the URL mappings in WEB-INF/classes/security-context.xml
+
+```xml
+        <intercept-url pattern="/account/**" access="hasRole('ROLE_GUEST')"/>
+        <intercept-url pattern="/settings/create**" access="hasRole('ROLE_ADMIN')"/>
+        <intercept-url pattern="/settings/**/*.properties" access="permitAll" method="GET"/>
+        <intercept-url pattern="/settings/**/*.json" access="permitAll" method="GET"/>
+        <intercept-url pattern="/settings/**" access="hasRole('ROLE_USER')"/>
+        <intercept-url pattern="/system/**" access="hasRole('ROLE_SYSTEM_ADMIN')"/>
+        <intercept-url pattern="/admin/**" access="hasRole('ROLE_ADMIN')"/>
+        <intercept-url pattern="/**" access="permitAll"/>
+```
+Please view the [Spring-Security documentation](http://static.springsource.org/spring-security/site/docs/3.1.x/reference/ns-config.html#ns-minimal) for more details.
+
 # Custom Security
 
 Spring-Security is a pluggable security framework which is used by Zuul. If you find that you have different security requirements than the default, you can edit the configuration files to your liking. 
@@ -120,18 +136,3 @@ Due to the nature of how LDAP or Active Directory can be configured, your mileag
 If you need assistance, open and issue and I'll do my best to assist. At some point in the future, I plan on building in a more sophisticated method for configuring alternate authentication mechanisms.
 
 
-# Access Control
-
-Zuul takes a very liberal approach to accessing the configuration services. By default, everyone is allowed to read the services. Sensitive values should be encrypted. If you decide that you'd rather tweak the settings, take a look at the URL mappings in WEB-INF/classes/security-context.xml
-
-```xml
-        <intercept-url pattern="/account/**" access="hasRole('ROLE_GUEST')"/>
-        <intercept-url pattern="/settings/create**" access="hasRole('ROLE_ADMIN')"/>
-        <intercept-url pattern="/settings/**/*.properties" access="permitAll" method="GET"/>
-        <intercept-url pattern="/settings/**/*.json" access="permitAll" method="GET"/>
-        <intercept-url pattern="/settings/**" access="hasRole('ROLE_USER')"/>
-        <intercept-url pattern="/system/**" access="hasRole('ROLE_SYSTEM_ADMIN')"/>
-        <intercept-url pattern="/admin/**" access="hasRole('ROLE_ADMIN')"/>
-        <intercept-url pattern="/**" access="permitAll"/>
-```
-Please view the [Spring-Security documentation](http://static.springsource.org/spring-security/site/docs/3.1.x/reference/ns-config.html#ns-minimal) for more details.
