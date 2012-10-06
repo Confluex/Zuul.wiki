@@ -103,7 +103,8 @@ For instance, if you'd rather use Active Directory with Basic Authentication you
             access-decision-manager-ref="accessDecisionManager">
         <s:intercept-url pattern="/account/**" access="hasRole('ROLE_GUEST')"/>
         <s:intercept-url pattern="/settings/create**" access="hasRole('ROLE_ADMIN')"/>
-        <s:intercept-url pattern="/settings/**/*.properties" access="permitAll"/>
+        <s:intercept-url pattern="/settings/**/*.properties" access="permitAll" method="GET"/>
+        <s:intercept-url pattern="/settings/**/*.json" access="permitAll" method="GET"/>
         <s:intercept-url pattern="/settings/**" access="hasRole('ROLE_USER')"/>
         <s:intercept-url pattern="/system/**" access="hasRole('ROLE_SYSTEM_ADMIN')"/>
         <s:intercept-url pattern="/admin/**" access="hasRole('ROLE_ADMIN')"/>
@@ -126,7 +127,8 @@ Zuul takes a very liberal approach to accessing the configuration services. By d
 ```xml
         <intercept-url pattern="/account/**" access="hasRole('ROLE_GUEST')"/>
         <intercept-url pattern="/settings/create**" access="hasRole('ROLE_ADMIN')"/>
-        <intercept-url pattern="/settings/**/*.properties" access="permitAll"/>
+        <intercept-url pattern="/settings/**/*.properties" access="permitAll" method="GET"/>
+        <intercept-url pattern="/settings/**/*.json" access="permitAll" method="GET"/>
         <intercept-url pattern="/settings/**" access="hasRole('ROLE_USER')"/>
         <intercept-url pattern="/system/**" access="hasRole('ROLE_SYSTEM_ADMIN')"/>
         <intercept-url pattern="/admin/**" access="hasRole('ROLE_ADMIN')"/>
