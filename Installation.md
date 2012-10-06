@@ -28,3 +28,11 @@ Have a look around the ZUUL_HOME/conf/zuul-data-config.properties file. You'll p
 I'm still working on a longer term plan for database provisioning so this is subject to change in the final release.
 
 _The first user to sign in should automatically be provisioned as a system administrator._ 
+
+# Custom Security
+
+[See the Security wiki page] (https://github.com/mcantrell/Zuul/wiki/Security)
+
+# Other Databases
+
+ZUUL_HOME/conf/zuul-data-config.properties has some sample configurations for other databases. It should be relatively straight forward. You'll have to drop your JDBC jar into the classpath somewhere (TOMCAT_HOME/lib for instance). If you need help, open up an issue and I'll be glad to assist.
