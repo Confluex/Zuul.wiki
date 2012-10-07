@@ -31,6 +31,14 @@ Tomcat uses the name as the context for the URL. For instance, if you name it co
 
 By default, Zuul starts up in an evaluation mode. It uses an embedded, in-memory database which will be wiped between restarts. For a production environment, you'll need to edit the TOMCAT_HOME/webapps/zuul/WEB-INF/classes/zuul-data-config.properties. 
 
+* Copy your database driver jar into TOMCAT_HOME/lib
+* Edit the jdbc.zuul.* settings
+* Restart your container
+
+<blockquote>
+Zuul needs to have admin access to the database upon startup in order to create the tables. You can demote its access to read/write after the initial deployment.
+</blockquote> 
+
 **Important Settings**
 
 There are example configurations in the file for different databases or you can provide your own. Here are the important properties and a brief description:
@@ -45,9 +53,7 @@ jdbc.zuul.dialect=(Hibernate dialect class name)
 jdbc.zuul.validationQuery=(Query which can be used to validate the connection)
 </pre>
 
-<blockquote>
-Drop your database JDBC driver's jar file into the TOMCAT_HOME/lib directory.
-</blockquote>
+
 
 
 # Email Configuration
