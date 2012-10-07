@@ -16,23 +16,54 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 		<tr>
 	</tbody>
 </table>
-# Environment
 
-* Create an environment variable named ZUUL_HOME
-* Unzip install file into this directory.
-* Copy the deploy/zuul.war file into your servlet container's appropriate directory (TOMCAT_HOME/webapps for Tomcat).
+# Deployment
 
-Have a look around the ZUUL_HOME/conf/zuul-data-config.properties file. You'll probably want to make some adjustments. By default, it's setup to run an embedded database and SMTP server for evaluation purposes. 
+* Copy the war file to TOMCAT_HOME/deploy/zuul.war 
+* Start the server
+* Access the application http://servername:8080/zuul
 
-**Warning**
-I'm still working on a longer term plan for database provisioning so this is subject to change in the final release.
+<blockquote>
+Tomcat uses the name as the context for the URL. For instance, if you name it config.war, the application will be available as http://servername:8080/config. If you'd like to have it accessible from /, then rename it to ROOT.war 
+</blockquote>
 
-_The first user to sign in should automatically be provisioned as a system administrator._ 
+# Database Configuration
+
+By default, Zuul starts up in an evaluation mode. It uses an embedded, in-memory database which will be wiped between restarts. For a production environment, you'll need to edit the TOMCAT_HOME/webapps/zuul/WEB-INF/classes/zuul-data-config.properties. 
+
+**Important Settings**
+
+There are example configurations in the file for different databases or you can provide your own. Here are the important properties and a brief description:
+
+<pre>
+jdbc.zuul.url=(JDBC driver specific URL)
+jdbc.zuul.generate.ddl=(validate or none)
+jdbc.zuul.username=(your login name)
+jdbc.zuul.password=(your login password)
+jdbc.zuul.driver=(JDBC driver class name)
+jdbc.zuul.dialect=(Hibernate dialect class name)
+jdbc.zuul.validationQuery=(Query which can be used to validate the connection)
+</pre>
+
+# Email Configuration
+
+You'll also want to put in your SMTP server values in order to receive mail notifications. In future deployments, the SMTP settings will be moved to the database and I'll provide a user interface to modify the settings.
+
+
+**Important Properties**
+<pre>
+smtp.port=(probably 25)
+smtp.host=(DNS or IP of your outgoing SMTP server)
+smtp.from=(email address to send emails as)
+smtp.username=(optional credentials if your server requires it)
+smtp.password=(optional credentials if your server requires it)
+</pre>
+
+# Administrator Account
+
+The first user to sign in should automatically be provisioned as a system administrator. Subsequent users will follow the normal workflow.
 
 # Custom Security
 
 [See the Security wiki page] (https://github.com/mcantrell/Zuul/wiki/Security)
 
-# Other Databases
-
-ZUUL_HOME/conf/zuul-data-config.properties has some sample configurations for other databases. It should be relatively straight forward. You'll have to drop your JDBC jar into the classpath somewhere (TOMCAT_HOME/lib for instance). If you need help, open up an issue and I'll be glad to assist.
