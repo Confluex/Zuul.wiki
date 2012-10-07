@@ -63,6 +63,12 @@ Spring-Security is a pluggable security framework which is used by Zuul. If you 
 
 For instance, if you'd rather use Active Directory with Basic Authentication you can edit the WEB-INF/classes/security-context.xml file with the following configuration:
 
+<blockquote>
+Due to the nature of how LDAP or Active Directory can be configured, your mileage may vary. You'll probably want to adjust the search paths and login credentials to match your environment and needs but this will get you started. Please check the [Spring-Security documentation] (http://static.springsource.org/spring-security/site/docs/3.1.x/reference/ldap.html) to learn more. 
+
+If you need assistance, open and issue and I'll do my best to assist. At some point in the future, I plan on building in a more sophisticated method for configuring alternate authentication mechanisms.
+</blockquote>
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -132,9 +138,4 @@ For instance, if you'd rather use Active Directory with Basic Authentication you
 </beans>
 ```
 
-<blockquote>
-Due to the nature of how LDAP or Active Directory can be configured, your mileage may vary. You'll probably want to adjust the search paths and login credentials to match your environment and needs but this will get you started. Please check the [Spring-Security documentation] (http://static.springsource.org/spring-security/site/docs/3.1.x/reference/ldap.html) to learn more. 
-
-If you need assistance, open and issue and I'll do my best to assist. At some point in the future, I plan on building in a more sophisticated method for configuring alternate authentication mechanisms.
-</blockquote>
 
