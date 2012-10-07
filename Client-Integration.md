@@ -179,5 +179,9 @@ If you aren't using spring, you can configure the properties file directly from 
 
 # Non-Java Clients
 
-TODO
+Accessing the json or properties file with the language or API of your choice should be straight forward.  The values are encrypted with PBEWithMD5AndDES and encoded with Base64.
+
+<blockquote>
+Future versions may support stronger crypto algorithms such as PBEWithMD5AndTripleDES. This will require that the server have the [Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files] (https://www.google.com/search?q=Java+Cryptography+Extension+(JCE)+Unlimited+Strength+Jurisdiction+Policy+Files) installed.
+</blockquote>
 
