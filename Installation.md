@@ -45,6 +45,11 @@ jdbc.zuul.dialect=(Hibernate dialect class name)
 jdbc.zuul.validationQuery=(Query which can be used to validate the connection)
 </pre>
 
+<blockquote>
+Drop your database JDBC driver's jar file into the TOMCAT_HOME/lib directory.
+</blockquote>
+
+
 # Email Configuration
 
 You'll also want to put in your SMTP server values in order to receive mail notifications. In future deployments, the SMTP settings will be moved to the database and I'll provide a user interface to modify the settings.
