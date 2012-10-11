@@ -29,7 +29,7 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 
 # Upgrades
 
-If you're updating from a previous verion of Zuul, please
+If you're updating from a previous version of Zuul, please
 [See the Upgrades wiki page](https://github.com/mcantrell/zuul/wiki/Upgrades).
 
 # Deployment
