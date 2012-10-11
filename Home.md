@@ -1,5 +1,25 @@
 Zuul is a free, open source web application which can be used to centralize and manage configuration for your internal applications. It enables your operations team to control changes and your developers a centralized place to organize settings. 
 
+# Features
+
+* Encryption for sensitive values
+* Role based access control 
+* Isolated configurations by environment (qa, dev, prod, etc.)
+* RESTful web services for easy client integration
+ - JSON
+ - Java Properties
+* Spring Client for Java Applications
+ - Custom Namespace
+ - Disk caching for offline development or system down status
+
+# Road Map
+
+* Auditing
+* Versioning
+* PGP encryption
+* Search
+
+
 [Project Homepage](http://devnull.org/)
 
 
