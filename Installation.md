@@ -11,8 +11,8 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 	</thead>
 	<tbody>
 		<tr>
-			<td><a href="https://s3.amazonaws.com/devnull.org/zuul-web-1.0-SNAPSHOT.war">1.0-SNAPSHOT</a></td>
-			<td><strong>warning:</strong> <em>still under active development</em></td>
+			<td><a href="https://s3.amazonaws.com/devnull.org/zuul-web-1.0-RC1.war">1.0-RC1</a></td>
+			<td>1.0 Release Candidate #1</td>
 		<tr>
 	</tbody>
 </table>
