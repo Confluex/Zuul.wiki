@@ -6,8 +6,8 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 	<thead>
 		<tr>
 			<th>Version</th>
-			<th>Stable</th>
 			<th>Released</th>
+			<th>Stable</th>
 			<th>Notes</th>
 		</tr>
 	</thead>
