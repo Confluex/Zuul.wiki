@@ -27,6 +27,10 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 	</tbody>
 </table>
 
+# Upgrades
+
+[See the Upgrades wiki page](https://github.com/mcantrell/zuul/wiki/Upgrades)
+
 # Deployment
 
 * Copy the war file to TOMCAT_HOME/deploy/zuul.war 
