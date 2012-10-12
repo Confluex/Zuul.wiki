@@ -13,12 +13,6 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 	</thead>
 	<tbody>
 		<tr>
-			<td><a href="https://s3.amazonaws.com/devnull.org/zuul-web-1.0-RC1.war">1.0-RC1</a></td>
-			<td>10/10/2012</td>
-			<td>pre-production (stable)</td>
-			<td>1.0 Release Candidate #1</td>
-		<tr>	
-		<tr>
 			<td><a href="https://s3.amazonaws.com/devnull.org/zuul-web-1.0-RC2-SNAPSHOT.war">1.0-RC2-SNAPSHOT</a></td>
 			<td>10/11/2012</td>
 			<td>development</td>
