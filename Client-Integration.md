@@ -37,7 +37,7 @@ You can use the zuul-spring-client to simplify access to these resources if you 
 ```xml
 <groupId>org.devnull</groupId>
 <artifactId>zuul-spring-client</artifactId>
-<version>1.0-RC1</version>
+<version>1.0</version>
 ```
 
 **context.xml**
