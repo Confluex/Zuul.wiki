@@ -151,7 +151,7 @@ One convenient way of configuring this is to simply start your server with the c
 -DZUUL_PASSWORD=badpassword1
 </pre>
 
-This isn't the most secure but it works. Alternately, you could set the system environment variable pragmatically before the spring bootstrap runs. Ultimately, this is more secure but still not perfect. I'm still working on ideas for making this password exchange more secure. 
+I'm still working on ideas for making this password exchange more secure. 
 <hr/>
 
 # Jasypt
