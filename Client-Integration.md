@@ -154,7 +154,7 @@ One convenient way of configuring this is to simply start your server with the c
 This isn't the most secure but it works. Alternately, you could set the system environment variable pragmatically before the spring bootstrap runs. Ultimately, this is more secure but still not perfect. I'm still working on ideas for making this password exchange more secure. 
 <hr/>
 
-# Jaspyt
+# Jasypt
 
 If you prefer you can use the [Jasypt](http://www.jasypt.org/) java API directly.
 
