@@ -1,6 +1,6 @@
 <blockquote>
 <h3>Legacy Documentation</h3>
-This document is an archived version for version 1.0. <a href="https://github.com/mcantrell/Zuul/wiki/Security">See the current document here</a>.
+This document is an archived version for version 1.0. <a href="Security">See the current document here</a>.
 </blockquote>
 
 By default, Zuul uses OpenID as its authentication mechanism. Users will be allowed in under a guest role until they complete their profile registration. Upon registration, they will become read-only users of the system. 
