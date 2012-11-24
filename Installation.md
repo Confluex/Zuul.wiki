@@ -55,4 +55,4 @@ The first user to sign in should automatically be provisioned as a system admini
 
 # Custom Security
 
-Zuul is built upon a pluggable security framework. If you require changes (such as LDAP authentication) please [see the Security wiki page] (https://github.com/mcantrell/Zuul/wiki/Security).
+Zuul is built upon a pluggable security framework. If you require changes (such as LDAP authentication) please [see the Security wiki page] (Security).
