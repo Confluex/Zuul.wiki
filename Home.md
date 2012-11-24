@@ -7,6 +7,7 @@ Zuul is a free, open source web application which can be used to centralize and 
 # Features
 
 * Encryption for sensitive values
+* OpenID or LDAP Auhtenitcation
 * Role based access control 
 * Isolated configurations by environment (qa, dev, prod, etc.)
 * RESTful web services for easy client integration
