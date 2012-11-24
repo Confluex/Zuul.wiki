@@ -1,5 +1,5 @@
 <blockquote>
-  This document covers the latest version (1.1). You can view the 1.0 installation document here
+  This document covers the latest version (1.1). You can view the 1.0 [installation document here](https://github.com/mcantrell/Zuul/wiki/archive---1.0-Installation)
 </blockquote>
 
 Zuul requires a java servlet container. For this document, I'll assume you're using [Tomcat](http://tomcat.apache.org).
