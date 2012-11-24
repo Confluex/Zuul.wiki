@@ -1,3 +1,9 @@
+<blockquote>
+<h3>Legacy Documentation</h3>
+This document is an archived version for version 1.0. <a href="Installation">See the current document here</a>.
+</blockquote>
+
+
 Zuul requires a java servlet container. For this document, I'll assume you're using [Tomcat](http://tomcat.apache.org).
 
 # Downloads
