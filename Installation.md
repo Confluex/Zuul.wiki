@@ -26,7 +26,7 @@ In step #2 above, you copied the sample config files into your server's classpat
 * Copy your database driver jar into the serrver's classpath. e.g.: $TOMCAT_HOME/lib
  - it comes with drivers for H2 if you're using it in TCP mode
 * Edit zuul-data-config.properties
-* Edit the jdbc.zuul.* settings
+ - Modify the jdbc.zuul.* settings (see comments inside the file)
 * Restart your server
 
 <blockquote>
