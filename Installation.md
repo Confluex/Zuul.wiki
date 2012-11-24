@@ -11,8 +11,10 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 
 # Deployment
 
-* Unzip the .war archive to your application server. e.g. $TOMCAT_HOME/webapps/zuul
-* Copy the WEB-INF/classes/examples somewhere into the server's classpath. e.g. $TOMCAT_HOME/lib
+* Unzip the .war archive to your application server. 
+ - example: $TOMCAT_HOME/webapps/zuul
+* Copy the config files located in WEB-INF/classes/examples somewhere into the server's classpath. 
+ - example: $TOMCAT_HOME/lib works for Tomcat
 * Update the config files to match your environment (see notes below)
 * Start the server
 * Access the application http://servername:8080/zuul
