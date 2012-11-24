@@ -5,8 +5,18 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 * [1.1-SNAPSHOT](https://s3.amazonaws.com/devnull.org/zuul-web-1.1-SNAPSHOT.war)
 * [1.0 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.0.war)
 
+# Upgrades
+
+* Remember to backup your existing installation 
+ - Database
+ - Zuul web context
+ - Configuration Files
+* Check for changes to the example configation files in WEB-INF/classes/examples 
+ - Use a good diff tool or just eyeball it.. they aren't too complicated
+
 # Deployment
 
+* Stop your server
 * Unzip the .war archive to your application server. 
  - example: $TOMCAT_HOME/webapps/zuul
 * Copy the config files located in WEB-INF/classes/examples somewhere into the server's classpath. 
