@@ -15,13 +15,16 @@ Zuul is a free, open source web application which can be used to centralize and 
 * Spring Client for Java Applications
  - Custom Namespace
  - Disk caching for offline development or system down status
+* Auditing
+* Searching
 
 # Road Map
 
-* Auditing
 * Versioning
 * PGP encryption
-* Search
+* Stronger PBE algorithm support
+* Configuration Hierarchies
+* Client access analysis (to see dependencies)
 
 
 [Project Homepage](http://devnull.org/)
