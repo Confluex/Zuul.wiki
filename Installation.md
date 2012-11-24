@@ -16,7 +16,11 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 
 # Database Configuration
 
-In step #2 above, you copied the sample config files into your server's classpath. By default, it will start up with an embedded database for evaluation purposes. This database will be reset between server restarts so you will need to configure a more permanent location for your data.
+<blockquote>
+In step #2 above, you copied the sample config files into your server's classpath. The zuul-data-config.propeties file contains the database related settings.
+</blockquote>
+
+By default, it will start up with an embedded database for evaluation purposes. This database will be reset between server restarts so you will need to configure a more permanent location for your data.
 
 * Copy your database driver jar into the serrver's classpath. e.g.: $TOMCAT_HOME/lib
  - it comes with drivers for H2 if you're using it in TCP mode
