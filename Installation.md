@@ -37,7 +37,8 @@ Zuul needs to have admin access to the database upon startup in order to create 
 
 Zuul can send out notifications via email. For instance, users can request elevated permissions from the administrators. In order for this functionality to work, the SMTP server will need to be configured. 
 
-See the smtp.* settings in zuul-data-config.properties
+* Edit the zuul-data-config.properties
+ - Modify the smtp.* settings
 
 # Administrator Account
 
