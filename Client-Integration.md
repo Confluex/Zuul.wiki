@@ -155,7 +155,10 @@ _If left un-configured, the application will throw an exception upon startup if 
 
 **Decryption**
 
-If you have encrypted properties, you'll need to configure the password. As of version 1.1, there are two options. Use the password attribute on the zuul:properties element or set the system environment variable.
+If you have encrypted properties, you'll need to configure the password. As of version 1.1, there are two options:
+
+* Use the password attribute on the zuul:properties element 
+* Set the system environment variable: ZUUL_PASSWORD
 
 
 <blockquote>The System environment variable can be passed to the JVM via a parameter</blockquote>
