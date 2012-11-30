@@ -106,6 +106,18 @@ There are a variety of strategies for configuring the environment property (Spri
 			<td>false</td>
 		<tr>
 		<tr>
+			<td>ssl</td>
+			<td>Set to true if zuul endpoints are hosted via HTTPS</td>
+			<td>false</td>
+			<td>false</td>
+		<tr>
+		<tr>
+			<td>password</td>
+			<td>Password key used to decrypt settings. Will look for system property ZUUL_PASSWORD if not supplied here.</td>
+			<td>null</td>
+			<td>false</td>
+		<tr>		
+		<tr>
 			<td>http-client-ref</td>
 			<td>Reference to a custom httpcomponents http-client</td>
 			<td>A default client is created by default. You can override if needed</td>
@@ -143,15 +155,14 @@ _If left un-configured, the application will throw an exception upon startup if 
 
 **Decryption**
 
-If you have encrypted properties, you'll need to configure the password. This is currently read from the system environment variable: ZUUL_PASSWORD. 
+If you have encrypted properties, you'll need to configure the password. As of version 1.1, there are two options. Use the password attribute on the zuul:properties element or set the system environment variable.
 
-One convenient way of configuring this is to simply start your server with the configuration option.
 
+<blockquote>The System environment variable can be passed to the JVM via a parameter</blockquote>
 <pre>
 -DZUUL_PASSWORD=badpassword1
 </pre>
 
-I'm still working on ideas for making this password exchange more secure. 
 <hr/>
 
 # Jasypt
@@ -184,4 +195,3 @@ Accessing the json or properties file with the language or API of your choice sh
 <blockquote>
 Future versions may support stronger crypto algorithms such as PBEWithMD5AndTripleDES. This will require that the server have the <em>Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files</em> installed.
 </blockquote>
-
