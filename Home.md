@@ -21,7 +21,7 @@ Zuul is a free, open source web application which can be used to centralize and 
 
 # Road Map
 
-* Versioning
+* Environmental role restrictions
 * PGP encryption
 * Stronger PBE algorithm support
 * Configuration Hierarchies
