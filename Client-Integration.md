@@ -60,7 +60,18 @@ http://www.springframework.org/schema/context http://www.springframework.org/sch
 </beans>
 ```
 
-There are a variety of strategies for configuring the environment property (Spring expression language, properties files, environment variables, etc.). Get creative. I'll post some examples if I get some time. 
+### Dynamic Configuration of Environment 
+
+There are a variety of strategies for configuring the environment property (Spring expression language, profiles, etc.). I've configured an example which uses spring profiles:
+
+**Context:**
+
+https://github.com/mcantrell/Zuul/blob/master/zuul-spring-client/src/test/resources/test-zuul-profiles-context.xml
+
+**Tests:**
+
+https://github.com/mcantrell/Zuul/tree/master/zuul-spring-client/src/test/groovy/org/devnull/client/spring/profiles
+
 
 <hr/>
 
