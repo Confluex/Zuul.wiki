@@ -1,4 +1,4 @@
-By default, Zuul uses OpenID Single Sign On as its authentication mechanism. Users will be allowed in under a guest role until they complete their profile registration. Upon registration, they will become read-only users of the system. 
+By default, Zuul uses OpenID Single Sign On as its authentication mechanism (LDAP is also supported, see below). Users will be allowed in under a guest role until they complete their profile registration. Upon registration, they will become read-only users of the system. 
 
 # Roles
 
