@@ -72,7 +72,7 @@ This will require that create a ldap.properties file somewhere in your server's 
 ldap.properties
 ```
 ldap.url=ldap://ldap.acme.com:389
-ldap.username=DOMAIN\\Zuul
+ldap.username=DOMAIN\\\\Zuul
 ldap.password=**********
 ldap.dn.ROLE_SYSTEM_ADMIN=CN=Zuul System Admins,CN=Users,DC=acme,DC=com
 ldap.dn.ROLE_ADMIN=CN=Zuul Admins,CN=Users,DC=acme,DC=com
