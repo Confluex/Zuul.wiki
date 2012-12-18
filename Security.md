@@ -84,4 +84,6 @@ ldap.user.search.base=cn=Users,DC=acme,DC=com
 ldap.user.search.filter=samAccountName={0}
 ```
 
+<blockquote>
 I'll be adding a more generic LDAP example soon.
+</blockquote>
