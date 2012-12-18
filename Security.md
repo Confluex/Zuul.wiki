@@ -1,4 +1,4 @@
-By default, Zuul uses OpenID as its authentication mechanism. Users will be allowed in under a guest role until they complete their profile registration. Upon registration, they will become read-only users of the system. 
+By default, Zuul uses OpenID Single Sign On as its authentication mechanism. Users will be allowed in under a guest role until they complete their profile registration. Upon registration, they will become read-only users of the system. 
 
 # Roles
 
@@ -59,14 +59,29 @@ Please view the [Spring-Security documentation](http://static.springsource.org/s
 
 # LDAP and Active Directory Authentication
 
-In order to enable LDAP authentication, edit the  WEB-INF/classes/security-context.xml
+If you'd like tighter control over your authenitcation, you can use LDAP or Active Directory to secure Zuul. Enable this mode by adding the following flag to your server's JAVA_OPTS:
 
-**Disable Open ID**
-* Comment out the import for security/security-openid.xml
-* Comment out the section which says Open ID Configuration inside the http element
+```
+-Dspring.profiles.active="security-ldap"
+```
 
-**Enable LDAP**
-* Uncomment the security/security-ldap.xml
-* Uncomment the section that says LDAP Configuration inside the http element
+This will require that create a ldap.properties file somewhere in your server's classpath (TOMCAT_HOME/lib/ldap.properties for instance). 
 
-The LDAP server configuration should be in the ldap.properties file which you copied into your server's classpath during [Installation](Installation). This file will need to be edited to match your environment.
+**Active Directory Example**
+
+ldap.properties
+```
+ldap.url=ldap://ldap.acme.com:389
+ldap.username=DOMAIN\\Zuul
+ldap.password=**********
+ldap.dn.ROLE_SYSTEM_ADMIN=CN=Zuul System Admins,CN=Users,DC=acme,DC=com
+ldap.dn.ROLE_ADMIN=CN=Zuul Admins,CN=Users,DC=acme,DC=com
+ldap.dn.ROLE_USER=CN=Zuul Users,CN=Users,DC=acme,DC=com
+ldap.group.search.base=cn=Users,DC=acme,DC=com
+ldap.group.role.attribute=distinguishedName
+ldap.group.filter=member={0}
+ldap.user.search.base=cn=Users,DC=acme,DC=com
+ldap.user.search.filter=samAccountName={0}
+```
+
+I'll be adding a more generic LDAP example soon.
