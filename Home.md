@@ -18,18 +18,18 @@ Zuul is a free, open source web application which can be used to centralize and 
  - Disk caching for offline development or system down status
 * Auditing
 * Searching
+* Environmental role restrictions
 
 # Road Map
 
-* Environmental role restrictions
 * PGP encryption
 * Stronger PBE algorithm support
 * Configuration Hierarchies
 * Client access analysis (to see dependencies)
+* Spring profile support
 
 
 [Project Homepage](http://devnull.org/)
-
 
 
 
