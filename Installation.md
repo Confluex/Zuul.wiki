@@ -2,6 +2,7 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 
 # Download
 
+* [1.2 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.2.war) - 12/17/2012
 * [1.1 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.1.war) - 11/29/2012
 * [1.0 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.0.war) - 10/25/2012
 
@@ -10,9 +11,6 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 * Remember to backup your existing installation 
  - Database
  - Zuul web context
- - Configuration Files
-* Check for changes to the example configation files in WEB-INF/classes/examples 
- - Use a good diff tool or just eyeball it.. they aren't too complicated
 
 # Deployment
 
@@ -21,6 +19,7 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
  - example: $TOMCAT_HOME/webapps/zuul
 * Copy the config files located in WEB-INF/classes/examples somewhere into the server's classpath. 
  - example: $TOMCAT_HOME/lib
+ - make the appropriate changes to match your environment
 * Start the server
 * Access the application http://servername:8080/zuul
 
@@ -49,10 +48,6 @@ Zuul can send out notifications via email. For instance, users can request eleva
 * Edit the zuul-data-config.properties
  - Modify the smtp.* settings
 
-# Administrator Account
+# Security
 
-The first user to sign in should automatically be provisioned as a system administrator. Subsequent users will follow the normal workflow.
-
-# Custom Security
-
-Zuul is built upon a pluggable security framework. If you require changes (such as LDAP authentication) please [see the Security wiki page] (Security).
+OpenID Single Sign On is enabled by default. LDAP authentication is also supported. See the [Security Page](Security) for more details.
