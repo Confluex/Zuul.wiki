@@ -57,13 +57,12 @@ http://www.jasypt.org/schema/encryption http://www.jasypt.org/schema/encryption/
 </beans>
 ```
 
-If you aren't using spring, you can configure the properties file directly from their API. Take a look at their docs until I can get time to provide an example.
+If you aren't using spring, you can configure the properties file directly from their API. If you're using stronger encryption algorithms (it uses PBEWithMD5AndDES by default which is not so secure anymore), you'll want to view the [Encryption](Encryption) wiki page.
+
+**See:** [Jasypt Documentation](http://www.jasypt.org/encrypting-configuration.html)
+
 <hr/>
 
-# Non-Java Clients
+# Other Clients
 
-Accessing the json or properties file with the language or API of your choice should be straight forward.  The values are encrypted with PBEWithMD5AndDES and encoded with Base64.
-
-<blockquote>
-Future versions may support stronger crypto algorithms such as PBEWithMD5AndTripleDES. This will require that the server have the <em>Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files</em> installed.
-</blockquote>
+Accessing the json or properties file with the language or API of your choice should be straight forward. See the [Encryption page](Encryption) for details on how values are encrypted.

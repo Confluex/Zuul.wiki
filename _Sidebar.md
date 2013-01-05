@@ -1,5 +1,6 @@
 * [Home](https://github.com/mcantrell/zuul/wiki/Home)
 * [Installation](https://github.com/mcantrell/zuul/wiki/Installation)
 * [Client Integration] (https://github.com/mcantrell/Zuul/wiki/Client-Integration)
+* [Encryption] (https://github.com/mcantrell/Zuul/wiki/Encryption)
 * [Security] (https://github.com/mcantrell/Zuul/wiki/Security)
 * [Developers] (https://github.com/mcantrell/Zuul/wiki/Developers)
