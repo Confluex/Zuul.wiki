@@ -12,31 +12,31 @@ By default, every JVM is able to do simple encryption. Without any modifications
 
 **AES (Bouncy Castle)**
 
-Name: PBEWITHSHA256AND128BITAES-CBC-BC
-Requirements: [Bouncy Castle API](http://www.bouncycastle.org/)
-Hashing Algorithm: SHA256
-Hashing Iterations: 1000
+- Name: PBEWITHSHA256AND128BITAES-CBC-BC
+- Requirements: [Bouncy Castle API](http://www.bouncycastle.org/)
+- Hashing Algorithm: SHA256
+- Hashing Iterations: 1000
 
 **Triple DES (Bouncy Castle)**
 
-Name: PBEWithSHAAnd2-KeyTripleDES-CBC
-Requirements: [Bouncy Castle API](http://www.bouncycastle.org/)
-Hashing Algorithm: SHA2 (TODO: verify which size)
-Hashing Iterations: 1000
+- Name: PBEWithSHAAnd2-KeyTripleDES-CBC
+- Requirements: [Bouncy Castle API](http://www.bouncycastle.org/)
+- Hashing Algorithm: SHA2 (TODO: verify which size)
+- Hashing Iterations: 1000
 
 **Triple DES (JCE)**
 
-Name: PBEWithMD5AndTripleDES
-Requirements: [JCE Unlimited Strength Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html)
-Hashing Algorithm: MD5
-Hashing Iterations: 1000
+- Name: PBEWithMD5AndTripleDES
+- Requirements: [JCE Unlimited Strength Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html)
+- Hashing Algorithm: MD5
+- Hashing Iterations: 1000
 
 **DES (JCE)**
 
-Name: PBEWithMD5AndDES
-Requirements: none (but not secure)
-Hashing Algorithm: MD5
-Hashing Iterations: 1000
+- Name: PBEWithMD5AndDES
+- Requirements: none (but not secure)
+- Hashing Algorithm: MD5
+- Hashing Iterations: 1000
 
 # Java PBE Details
 
