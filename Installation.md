@@ -48,6 +48,10 @@ Zuul can send out notifications via email. For instance, users can request eleva
 * Edit the zuul-data-config.properties
  - Modify the smtp.* settings
 
+# Encryption
+
+By default, AES, Triple DES (Bouncy Castle) and DES (JCE) should work "out of the box". If you want to use Triple DES provided by the JCE, you'll need to install the [Unlimited Strength JCE Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html). Simply unzip the jars and place them in your JAVA_HOME/jre/lib/security directory.
+
 # Security
 
 OpenID Single Sign On is enabled by default. LDAP authentication is also supported. See the [Security Page](Security) for more details.
