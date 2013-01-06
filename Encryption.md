@@ -60,5 +60,6 @@ The encrypted values produced by Jasypt (and thus Zuul) are are prefixed with th
 - Strip off the first 8 or 16 bytes as the salt
 - Keep the remaining bytes for the encrypted payload
 - Invoke the KDF function with the salt, iteration count and the password to create the secret key.
+- Use the secret key to decrypt the encrypted payload
 
 TODO document KDF functions and examples in various languages.
