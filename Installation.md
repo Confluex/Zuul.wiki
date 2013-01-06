@@ -50,9 +50,7 @@ Zuul can send out notifications via email. For instance, users can request eleva
 
 # Encryption
 
-Unless you wish to use the Triple DES mplementation provided by the JCE (PBEWithMD5AndTripleDES), you don't need to do anything.
-
-By default, AES, Triple DES (Bouncy Castle) and DES (JCE) should work "out of the box". If you want to use Triple DES provided by the JCE, you'll need to install the [Unlimited Strength JCE Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html). Simply unzip the jars and place them in your JAVA_HOME/jre/lib/security directory.
+Unfortunately, the JVM does not support strong encryption algorithms by default. You'll need to download and install the [Unlimited Strength JCE Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html). Simply unzip the jars and place them in your JAVA_HOME/jre/lib/security directory.
 
 # Security
 
