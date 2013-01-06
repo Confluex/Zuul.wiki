@@ -31,7 +31,7 @@ http://mydomain/zuul/settings/prod/hr-services-config.json
 
 # Spring Client
 
-You can use the zuul-spring-client to simplify access to these resources if you are using the spring framework. The spring client has been moved to a top level project. The documentation is provided here:
+You can use the zuul-spring-client to simplify access to these resources if you are using the Spring Framework. The Spring client has been moved to a top level project. The documentation is provided here:
 
 https://github.com/mcantrell/zuul-spring-client
 
