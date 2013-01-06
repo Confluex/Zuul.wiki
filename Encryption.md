@@ -43,4 +43,20 @@ If you're using Jasypt directly or using another language such as Node.js, Ruby,
 
 # Java PBE Details
 
-TODO document how passwords, salts, iteration vectors and hashing works.
+I'm no security expert but I'll do my best to explain this to the extent of my knowledge. Essentially, algorithms must have a key of X bytes and should be relatively random. Using passwords as keys posses two problems:
+
+ - They probably aren't going to match the number of bits you'll need to create a key
+ - They're based on a limited number of characters which restricts the amount of randomness available even if you have a super, duper, really great password.
+
+To overcome this limitation, RSA Labs created a few specs such as [PKCS#5](http://www.rsa.com/rsalabs/node.asp?id=2127) which outlines how to create cryptography keys from passwords with increased security.
+
+Essentially, the password is combined with a salt (usually random bits). This is then fed through a hashing algorithm many (1000+) times to create the secret key via an algorithm such as PBKDF2. The salt, hashing algorithm and iteration counts are not considered to be secret and may be freely exchanged.
+
+The encrypted values produced by Jasypt (and thus Zuul) are are prefixed with the salt (usually 8 or 16 bytes depending on the algorithm requirements). They are then Base64 encoded. Decrypting the results goes something like this:
+
+- Convert the Base64 string to bytes
+- Strip off the first 8 or 16 bytes as the salt
+- Keep the remaining bytes for the encrypted payload
+- Apply the salt, password and hash iteration count to a KDF (Key Derivation Function) to produce the secret key
+
+TODO document KDF
