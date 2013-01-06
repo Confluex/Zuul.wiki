@@ -43,7 +43,7 @@ If you're using Jasypt directly or using another language such as Node.js, Ruby,
 
 # Java PBE Details
 
-<blockquote>The PBE algorithms inside the JVM hide the details but if you're not using a Java Client, the following information may be useful for integrating your client into Zuul. I'll do my best to explain this to the extent of my knowledge.</blockquote>
+<blockquote>The PBE algorithms inside the JCE hide the details but if you're not using a Java Client, the following information may be useful for integrating your client into Zuul. I'll do my best to explain this to the extent of my knowledge.</blockquote>
 
 Essentially, algorithms must have a key of x bits and should be relatively random. Using passwords as keys posses two problems:
 
