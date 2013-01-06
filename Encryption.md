@@ -4,23 +4,22 @@
 
 Zuul utilizes PBE (Password Based Encryption) algorithms from the JCE (Java Cryptography Extension) and [Bouncy Castle](http://www.bouncycastle.org/) via the [Jasypt](http://www.jasypt.org/) API.
 
-If you utilize Java and [Zuul Spring Client](https://github.com/mcantrell/zuul-spring-client), the BouncyCastle APIs are bundled in for you. The JCE unlimited strength files still need to be installed if you decide to use use PBEWithMD5AndTripleDES.
 
 # Algorithms
 
-By default, every JVM is able to do simple encryption. Without any modifications, any java client can use DES encryption but it's no longer considered secure due to its small key size. Zuul has the ability to use stronger algorithms but the server and clients may have extra dependencies.
+By default, every JVM is able to do simple encryption. Without any modifications, any java client can use DES encryption but it's no longer considered secure due to its small key size. Zuul has the ability to use stronger algorithms but the server and clients will have extra dependencies.
 
 **AES (Bouncy Castle)**
 
 - Name: PBEWITHSHA256AND128BITAES-CBC-BC
-- Requirements: [Bouncy Castle API](http://www.bouncycastle.org/)
+- Requirements: [Bouncy Castle API](http://www.bouncycastle.org/) and [JCE Unlimited Strength Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html)
 - Hashing Algorithm: SHA256
 - Hashing Iterations: 1000
 
 **Triple DES (Bouncy Castle)**
 
 - Name: PBEWithSHAAnd2-KeyTripleDES-CBC
-- Requirements: [Bouncy Castle API](http://www.bouncycastle.org/)
+- Requirements: [Bouncy Castle API](http://www.bouncycastle.org/) and [JCE Unlimited Strength Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html)
 - Hashing Algorithm: SHA2 (TODO: verify which size)
 - Hashing Iterations: 1000
 
