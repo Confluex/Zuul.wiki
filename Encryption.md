@@ -104,3 +104,7 @@ describe('Crypto Spike Tests', function () {
     });
 });
 ```
+
+# PGP
+
+In the next version of Zuul (1.4), I plan on adding PGP support which should make integration with other platforms much easier (and secure).
