@@ -62,4 +62,45 @@ The encrypted values produced by Jasypt (and thus Zuul) are are prefixed with th
 - Invoke the KDF function with the salt, iteration count and the password to create the secret key.
 - Use the secret key to decrypt the encrypted payload
 
-TODO document KDF functions and examples in various languages.
+# PKDF1 vs PKDF2 
+The main issue that you're likely to run into is the version of the KDF function used. Although Java supports PKDF2 (which is more secure), Jasypt still uses PKDF1. There have been requests to enhance it but they've been declined:
+
+http://brianrepko.wordpress.com/2010/07/21/extending-jasypt-aes-and-blowfish-support/
+http://sourceforge.net/tracker/?func=detail&aid=3032821&group_id=183612&atid=905947
+
+PKDF2 is predominant in most other platforms. Replicating the PDKF1 behavior is relatively easy. The following is a Node.js (javascript) example using its crypto lib:
+
+_Mocha Test_
+```
+var should = require('should'),
+    crypto = require('crypto');
+
+describe('Crypto Spike Tests', function () {
+    var password = new Buffer('test', 'utf8');
+
+    var KDF = function(password, salt, iterations) {
+        var key = Buffer.concat([password, salt]);
+        for (var i = 0; i < iterations; i++) {
+            key = crypto.createHash("md5").update(key).digest();
+        }
+        return key;
+    };
+
+    it('should decrypt PBEWithMD5AndDES with 1000 hash iterations', function () {
+        var encryptedBuffer = new Buffer('/w5a6LHjfwbjhTLUAKiPKg==', 'base64');
+        var salt = encryptedBuffer.slice(0, 8);
+        var payload = encryptedBuffer.slice(8);
+
+        var key = KDF(password, salt, 1000);
+        var keyBuffer =  new Buffer(key, 'binary').slice(0,8);
+        var ivBuffer = new Buffer(key, 'binary').slice(8,16);
+
+        var decipher = crypto.createDecipheriv('des', keyBuffer, ivBuffer);
+        var msg = [];
+        msg.push(decipher.update(payload));
+        msg.push(decipher.final());
+        var decrypted = msg.join("");
+        decrypted.should.eql('abc');
+    });
+});
+```
