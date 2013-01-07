@@ -1,7 +1,3 @@
-<blockquote>
-<strong>Under Construction</strong>: I'm still working on this documentation. I should have more details available soon. 
-</blockquote>
-
 Zuul utilizes PBE (Password Based Encryption) algorithms from the JCE (Java Cryptography Extension) and [Bouncy Castle](http://www.bouncycastle.org/) via the [Jasypt](http://www.jasypt.org/) API.
 
 The Zuul server and [spring client](https://github.com/mcantrell/zuul-spring-client) are both bundled with everything except for the JCE Policy files. You'll need to [download](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html) and install them into your JAVA_HOME/jre/lib/security directory.
