@@ -39,8 +39,6 @@ By default, every JVM is able to do simple encryption. Without any modifications
 
 # Java PBE Details
 
-<blockquote>The PBE algorithms inside the JCE hide the details but if you're not using a Java Client, the following information may be useful for integrating your client into Zuul. I'll do my best to explain this to the extent of my knowledge.</blockquote>
-
 Essentially, algorithms must have a key of x bits and should be relatively random. Using passwords as keys posses two problems:
 
  - They probably aren't going to match the number of bits you'll need to create a key
