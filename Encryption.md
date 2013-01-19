@@ -112,3 +112,5 @@ With PGP support adds increased security but comes a few limitations:
  * Updating a PGP public key has the same limitations. Any assigned groups must have no encrypted values.
  
 Zuul has error handling and warnings around these rules but keep all of this in mind **before** you choose to use PGP encryption.
+
+If you need help generating keys, etc. [Please see the PGP Help page](PgpHelp).
