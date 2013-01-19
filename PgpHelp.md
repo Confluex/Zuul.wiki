@@ -1,7 +1,7 @@
 You can utilize the open source [GnuPG tool](http://www.gnupg.org/download/) or [Mac GNU Privacy Guard](http://macgpg.sourceforge.net/) for Mac OSX to manage your PGP keys. The following commands may be helpful to you in regards to Zuul.
 
 
-# Creating a new Public/Private key pair for your Key Ring
+# Creating a new Public/Private Key Pair
 
 Use the following to generate a new key. 
 ```
