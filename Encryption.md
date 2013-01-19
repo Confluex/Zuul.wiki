@@ -113,4 +113,4 @@ With PGP support adds increased security but comes a few limitations:
  
 Zuul has error handling and warnings around these rules but keep all of this in mind **before** you choose to use PGP encryption.
 
-If you need help generating keys, etc. [Please see the PGP Help page](PgpHelp).
+If you need help generating keys, etc. **[Please see the PGP Help page](PgpHelp)**.
