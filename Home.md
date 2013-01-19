@@ -6,7 +6,8 @@ Zuul is a free, open source web application which can be used to centralize and 
 
 # Features
 
-* Encryption for sensitive values
+* Encryption for sensitive values (PGP, AES, Triple DES, and DES)
+ - PGP only supports public key, no decryption operations are possible on the server
 * OpenID or LDAP Authentication
 * Role based access control 
 * Isolated configurations by environment (qa, dev, prod, etc.)
@@ -22,7 +23,6 @@ Zuul is a free, open source web application which can be used to centralize and 
 
 # Road Map
 
-* PGP encryption
 * Configuration Hierarchies
 * Client access analysis (to see dependencies)
 * Spring profile support

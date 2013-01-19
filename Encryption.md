@@ -101,4 +101,14 @@ describe('Crypto Spike Tests', function () {
 
 # PGP
 
-In the next version of Zuul (1.4), I plan on adding PGP support which should make integration with other platforms much easier (and secure).
+Zuul 1.4 adds increased encryption security and portability with the introduction of PGP public key encryption. You may now upload your ASCII armored public key:
+
+![PGP Key Screenshot](screenshots/pgp-key.png)
+
+With PGP support adds increased security but comes a few limitations:
+
+ * Decryption features are disabled because no secret key exists on the server. Clients are responsible for maintaining the secret key and decryption operations.
+ * Once a settings group has been updated to use a PGP key, it may not be changed to another key until all values are deleted or manually unencrypted
+ * Updating a PGP public key has the same limitations. Any assigned groups must have no encrypted values.
+ 
+Zuul has error handling and warnings around these rules but keep all of this in mind **before** you choose to use PGP encryption.
