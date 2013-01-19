@@ -10,8 +10,8 @@ gpg --gen-key
 
 They keyring is saved somewhere in your local user's home:
 
-Unix/Linux: ~/.gpg
-Windows: %APPDATA%\GnuPG
+* Unix/Linux: ~/.gpg
+* Windows: %APPDATA%\GnuPG
 
 <blockquote>You can override the default locations by specifying the --homedir option</blockquote>
 
