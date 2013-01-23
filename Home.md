@@ -31,6 +31,17 @@ Zuul is a free, open source web application which can be used to centralize and 
 
 [Project Homepage](http://devnull.org/)
 
+# Client Integration
+
+To integrate your applications, see the following pages:
+
+* [Client Integration] (https://github.com/mcantrell/Zuul/wiki/Client-Integration)
+* [Encryption] (https://github.com/mcantrell/Zuul/wiki/Encryption)
+
+# Authentication and Authorization
+
+See the [Security] (https://github.com/mcantrell/Zuul/wiki/Security) page.
+
 
 
 
