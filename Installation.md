@@ -2,6 +2,7 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 
 # Download
 
+* [1.4 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.4.1.war) - 1/23/2012
 * [1.3 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.3.war) - 1/6/2012
 * [1.2 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.2.1war) - 12/17/2012
 * [1.1 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.1.war) - 11/29/2012
