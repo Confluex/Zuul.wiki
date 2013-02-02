@@ -2,7 +2,7 @@ Zuul requires a java servlet container. For this document, I'll assume you're us
 
 <blockquote>
 <strong>
-As of Zuul 1.5, a JSP 2.2 or higher container is required (such as Tomcat 7). 
+As of Zuul 1.5, a JSP 2.2 or higher container is required (such as Tomcat 7). See <a href="https://github.com/mcantrell/Zuul/issues/46">issue #46</a> for details.
 </strong>
 </blockquote>
 
