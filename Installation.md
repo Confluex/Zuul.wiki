@@ -8,6 +8,7 @@ As of Zuul 1.5, a JSP 2.2 or higher container is required (such as Tomcat 7). Se
 
 # Download
 
+* [1.5 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.5.war) - 2/9/2012
 * [1.4 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.4.1.war) - 1/23/2012
 * [1.3 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.3.war) - 1/6/2012
 * [1.2 Release](https://s3.amazonaws.com/devnull.org/zuul-web-1.2.1war) - 12/17/2012
