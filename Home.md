@@ -23,13 +23,15 @@ Zuul is a free, open source web application which can be used to centralize and 
 
 # Road Map
 
-* Configuration Hierarchies
-* Client access analysis (to see dependencies)
-* Spring profile support
-* More client APIs
+* Rebranding
+* Minor fixes (change links to gravitar images to be https
+* Dependency upgrades (Spring, liquibase, etc...)
+* Upgrades to work on tomcat 8 and jetty as a runnable war
+* Oracle support
+* OpenID replacement
+* Somewhere in here, need automation for regression tests, and regression tests.  Help from anyone with docker experience would be great, as this is a big issue for support, and getting out releases.
 
-
-[Project Homepage](http://devnull.org/)
+[Project Homepage](https://github.com/Confluex/Zuul/wiki/Home)
 
 # Client Integration
 
